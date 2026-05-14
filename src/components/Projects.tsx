@@ -5,26 +5,26 @@ import './Projects.css';
 
 const projects = [
   {
-    title: 'Ataryo',
-    subtitle: 'Health-Tech Startup Website (Client Project)',
-    tech: ['TypeScript', 'Node.js', 'MySQL', 'React', 'REST APIs'],
-    description: 'Delivered a production-ready website for a health-tech startup. Designed and implemented backend APIs with structured request-response handling and secure data persistence using MySQL. Built an admin-controlled content management workflow enabling non-technical stakeholders to update site content securely.',
-    link: 'https://ataryo.com',
+    title: 'hyperCNL',
+    subtitle: 'Lightweight Compiler Front-end',
+    tech: ['C', 'Makefile'],
+    description: 'A lightweight compiler front-end in C that interprets a nested HTML-like language. Developed a recursive lexer and parser for validating markup syntax. Implemented a simple garbage collector for safe memory handling. Built using pure C for lightweight and efficient interpretation.',
+    link: '#',
     github: '#'
   },
   {
-    title: 'Dr. Mohit Mathur',
-    subtitle: 'Professional Portfolio Website (Client Project)',
-    tech: ['React', 'TypeScript', 'Tailwind CSS', 'Vite'],
-    description: 'Designed and developed a fully responsive professional portfolio website for a medical practitioner. Built with modern web technologies to ensure high performance and accessibility, featuring dynamic sections for services, patient testimonials, and contact information.',
-    link: 'https://drmohitmathur.com',
+    title: 'RCEX',
+    subtitle: 'C Encryption Library',
+    tech: ['C'],
+    description: 'A small and easy-to-use C encryption library inspired by the RC4 stream cipher. Designed a CLI tool for easy use. Built as a lightweight, universal C library for byte-level encryption.',
+    link: '#',
     github: '#'
   },
   {
-    title: 'PumpMate',
-    subtitle: 'Fuel Station Wait-Time & Recommendation System',
-    tech: ['Python', 'XGBoost', 'HTML', 'JavaScript'],
-    description: 'Developed a predictive system to estimate fuel station waiting time and recommend optimal stations based on historical data. Implemented a machine learning pipeline using XGBoost with feature engineering and evaluation using RMSE and MAE. Created a lightweight web interface.',
+    title: 'Human Posture Detection System',
+    subtitle: 'Real-time Computer Vision',
+    tech: ['Python', 'OpenCV'],
+    description: 'Developed a real-time computer vision system to detect and analyze human body posture using live camera input. Implemented pose estimation techniques to identify body landmarks and track movement patterns. Applied image processing and landmark detection algorithms for posture classification and monitoring.',
     link: '#',
     github: '#'
   }
@@ -32,12 +32,24 @@ const projects = [
 
 const publications = [
   {
-    title: 'A Convolutional Neural Network Based Mechanism for Human Body Posture Analysis',
-    venue: 'IEEE Xplore, ICCT 2025'
+    title: 'Smart India Hackathon 2025',
+    venue: 'Selected in college round (Mystic & AquaRescue)'
   },
   {
-    title: 'Leveraging Predictive Analytics for Stock Retail and Sales Optimization',
-    venue: 'ICNCDA 2025, Jaipur'
+    title: 'Innovate Bharat Hackathon 2026 Finalist',
+    venue: 'Developed "Path Guard" (Social Impact & Smart India Solutions)'
+  },
+  {
+    title: '150+ LeetCode Problems',
+    venue: 'Focused on DSA and algorithmic problem-solving'
+  },
+  {
+    title: 'Project Development Using Java (45.5 hrs)',
+    venue: 'Udemy Certification'
+  },
+  {
+    title: 'Advanced C Programming (29 hrs)',
+    venue: 'Udemy Certification'
   }
 ];
 
@@ -189,7 +201,7 @@ const Projects: React.FC = () => {
         className="publications-section"
       >
         <h3 className="flex-center gap-2 mb-4">
-          <BookOpen className="text-accent" /> Research Publications
+          <BookOpen className="text-accent" /> Achievements & Certifications
         </h3>
         <div className="pub-grid">
           {publications.map((pub, index) => (

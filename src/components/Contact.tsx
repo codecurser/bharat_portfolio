@@ -50,7 +50,7 @@ const Contact: React.FC = () => {
               <div className="info-icon"><Mail size={20} /></div>
               <div>
                 <h5>Email</h5>
-                <a href="mailto:aryansharma35x@gmail.com">aryansharma35x@gmail.com</a>
+                <a href="mailto:bharat.chaudhary2004@gmail.com">bharat.chaudhary2004@gmail.com</a>
               </div>
             </div>
 
@@ -58,7 +58,7 @@ const Contact: React.FC = () => {
               <div className="info-icon"><Phone size={20} /></div>
               <div>
                 <h5>Phone</h5>
-                <a href="tel:+919412678204">+91 9412678204</a>
+                <a href="tel:+918439265365">+91 8439265365</a>
               </div>
             </div>
 
@@ -72,11 +72,11 @@ const Contact: React.FC = () => {
           </div>
 
           <div className="social-links">
-            <a href="https://github.com/codecurser" target="_blank" rel="noreferrer" className="social-icon">
-              <Github size={20} />
+            <a href="https://leetcode.com/" target="_blank" rel="noreferrer" className="social-icon">
+              <span className="font-mono" style={{fontSize: '10px', fontWeight: 'bold'}}>LC</span>
             </a>
-            <a href="https://linkedin.com/in/aryan-sharma" target="_blank" rel="noreferrer" className="social-icon">
-              <Linkedin size={20} />
+            <a href="https://github.com/BHARAT-200" target="_blank" rel="noreferrer" className="social-icon">
+              <Github size={20} />
             </a>
           </div>
         </motion.div>
@@ -125,7 +125,7 @@ const Contact: React.FC = () => {
       </div>
       
       <footer className="footer">
-        <p>&copy; {new Date().getFullYear()} Aryan Sharma. Crafted with 💻 and ❤️.</p>
+        <p>&copy; {new Date().getFullYear()} Bharat Chaudhary. Crafted with 💻 and ❤️.</p>
       </footer>
     </section>
   );

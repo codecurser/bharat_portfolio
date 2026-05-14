@@ -6,22 +6,22 @@ const skills = [
   {
     category: 'Languages',
     icon: <Code />,
-    items: ['Java', 'C', 'TypeScript', 'JavaScript']
+    items: ['Java', 'Python', 'C']
   },
   {
-    category: 'Backend & Frameworks',
+    category: 'Web Technologies',
     icon: <Server />,
-    items: ['Java Servlets', 'JDBC', 'JPA (Hibernate)', 'REST APIs', 'Spring Boot (Basics)', 'React', 'Node.js']
+    items: ['HTML', 'CSS', 'JavaScript', 'Spring Boot', 'JDBC']
   },
   {
     category: 'Databases & Tools',
     icon: <Database />,
-    items: ['MySQL', 'SQL', 'Git', 'GitHub', 'Maven', 'Postman']
+    items: ['MySQL', 'Git', 'GitHub', 'VS Code', 'Makefile']
   },
   {
-    category: 'Core CS & Systems',
+    category: 'Concepts',
     icon: <Layers />,
-    items: ['Data Structures', 'Algorithms', 'OOP', 'Design Patterns', 'Unix/Linux', 'Shell Scripting']
+    items: ['Data Structures', 'Algorithms', 'OOPs', 'DBMS']
   }
 ];
 

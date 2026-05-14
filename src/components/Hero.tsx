@@ -54,7 +54,7 @@ const Hero = () => {
             animate={{ opacity: 1 }}
             className="hero-title"
           >
-            {"ARYAN".split("").map((char, i) => (
+            {"BHARAT".split("").map((char, i) => (
               <motion.span
                 key={i}
                 initial={{ opacity: 0, y: 50, rotateX: -90 }}
@@ -72,9 +72,9 @@ const Hero = () => {
               animate={{ opacity: 1, filter: "blur(0px)" }}
               transition={{ duration: 1, delay: 0.8 }}
               className="text-gradient glitch-text" 
-              data-text="SHARMA"
+              data-text="CHAUDHARY"
             >
-              SHARMA
+              CHAUDHARY
             </motion.span>
           </motion.h1>
 
@@ -84,7 +84,7 @@ const Hero = () => {
             transition={{ duration: 0.8, delay: 1 }}
             className="hero-role typing-cursor font-mono"
           >
-            &gt; FULL_STACK_ENGINEER.exe
+            &gt; SOFTWARE_ENGINEER.exe
           </motion.h2>
 
           <motion.p 
@@ -93,7 +93,7 @@ const Hero = () => {
             transition={{ duration: 0.8, delay: 1.2 }}
             className="hero-subtitle"
           >
-            Computer Science undergraduate engineering seamless, database-driven systems and real-world architectures for visionary startups. 
+            Computer Science student with strong foundations in Data Structures, OOP, DBMS, and systems programming. Experienced in developing compilers, encryption libraries, and real-time computer vision systems. 
           </motion.p>
           
           <motion.div 
@@ -127,16 +127,16 @@ const Hero = () => {
             className="hero-stats font-mono cyber-box-container"
           >
             <div className="cyber-box">
-              <span className="stat-number text-gradient">02+</span>
-              <span className="stat-label">YRS_EXP</span>
+              <span className="stat-number text-gradient">150+</span>
+              <span className="stat-label">LEETCODE</span>
             </div>
             <div className="cyber-box">
-              <span className="stat-number text-gradient">05+</span>
+              <span className="stat-number text-gradient">03+</span>
               <span className="stat-label">PROJECTS</span>
             </div>
             <div className="cyber-box">
               <span className="stat-number text-gradient">02</span>
-              <span className="stat-label">PUB.PAPERS</span>
+              <span className="stat-label">HACKATHONS</span>
             </div>
           </motion.div>
         </div>

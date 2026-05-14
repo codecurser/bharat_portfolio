@@ -37,10 +37,10 @@ const About: React.FC = () => {
           
           <h3 className="about-subtitle">The Story So Far</h3>
           <p className="about-text">
-            I'm a Computer Science and Engineering undergraduate with a strong foundation in Java full-stack and backend development. My curiosity for database-driven systems and software architecture has led me to build real-world applications tailored to the visionary needs of startup clients.
+            I'm a Computer Science student with strong foundations in Data Structures, OOP, DBMS, and systems programming. I am skilled in building efficient, low-level and backend-focused applications, with a keen interest in scalable software development and problem-solving.
           </p>
           <p className="about-text">
-            From crafting secure Java Servlets backends to integrating machine learning models with accessible React interfaces, I focus on scalable, maintainable technical solutions. When I'm not coding, I'm publishing research or optimizing data structures for my next big project.
+            I have hands-on experience in C, Java, Python, and MySQL. From developing compilers and encryption libraries to real-time computer vision systems, I focus on building robust solutions and optimized algorithms.
           </p>
         </motion.div>
 
@@ -59,30 +59,27 @@ const About: React.FC = () => {
             <div className="timeline-item">
               <div className="timeline-dot"></div>
               <div className="timeline-content glass-panel">
-                <div className="timeline-date">July 2023 - June 2027</div>
-                <h4>B.Tech in Computer Science and Engineering</h4>
+                <div className="timeline-date">2023 - Present</div>
+                <h4>B.Tech in Computer Science Engineering</h4>
                 <p>Sharda University, Greater Noida</p>
-                <div className="cgpa">CGPA: 8.3/10</div>
               </div>
             </div>
 
             <div className="timeline-item">
               <div className="timeline-dot"></div>
               <div className="timeline-content glass-panel">
-                <div className="timeline-date">April 2020 - March 2021</div>
-                <h4>Intermediate (CBSE)</h4>
-                <p>Golden Public School, Muzaffarnagar</p>
-                <div className="cgpa">Score: 85.2%</div>
+                <div className="timeline-date">2023</div>
+                <h4>Class XII (CBSE)</h4>
+                <p>Heritage Academy</p>
               </div>
             </div>
 
             <div className="timeline-item">
               <div className="timeline-dot"></div>
               <div className="timeline-content glass-panel">
-                <div className="timeline-date">April 2018 - March 2019</div>
-                <h4>Matriculation (CBSE)</h4>
-                <p>Golden Public School, Muzaffarnagar</p>
-                <div className="cgpa">Score: 77.2%</div>
+                <div className="timeline-date">2021</div>
+                <h4>Class X (CBSE)</h4>
+                <p>Heritage Academy</p>
               </div>
             </div>
           </div>

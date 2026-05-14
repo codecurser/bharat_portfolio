@@ -27,7 +27,7 @@ const Navbar = () => {
       <div className="navbar-container">
         <a href="#home" className="logo font-mono">
           <Terminal size={24} className="text-accent" />
-          <span>SYS.ARYAN</span>
+          <span>SYS.BHARAT</span>
         </a>
 
         <div className="desktop-menu font-mono">
